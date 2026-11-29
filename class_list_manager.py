@@ -1,9 +1,9 @@
-# MIS 211 Bonus Assignment (GitHub Teamwork)
+ # MIS 211 Bonus Assignment (GitHub Teamwork)
 
 names = ["Sara", "Noura", "Lama", "Reem", "Amal", "Lama"]
 
  # =====  Each student adds her function BELOW this line  =====
-# Written by:Noura (task 5)
+# Written by:Noura(task 5)
 def to_upper(names):
     result = []
     for name in names:
