@@ -2,7 +2,7 @@
 
 names = ["Sara", "Noura", "Lama", "Reem", "Amal", "Lama"]
 
-# =====  Each student adds her function BELOW this line  =====
+ # =====  Each student adds her function BELOW this line  =====
 # Written by:Noura (task 5)
 def to_upper(names):
     result = []
