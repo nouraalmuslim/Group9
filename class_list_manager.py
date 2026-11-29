@@ -1,4 +1,3 @@
-# Class List Manager - Group 9
 # MIS 211 Bonus Assignment (GitHub Teamwork)
 
 names = ["Sara", "Noura", "Lama", "Reem", "Amal", "Lama"]
@@ -14,6 +13,18 @@ def to_upper(names):
 def count_names(names):
     return len(names)
 
+# Written by: Neam (task 8)
+def sort_names(names):
+    return sorted(names)
+
+# Written by: Joud (task 3)
+def remove_duplicates(names):
+    result = []
+    for name in names:
+        if name not in result:
+            result.append(name)
+    return result
+
 # ===== Each student adds her function ABOVE this line =====
 
 def main():
@@ -21,6 +32,8 @@ def main():
     print("Class list:", names)
     print("Uppercase names:", to_upper(names))
     print("Number of names:", count_names(names))
+    print("Sorted names:", sort_names(names))
+    print("Names without duplicates:", remove_duplicates(names))
     # Each student calls her function here, for example:
     
 
