@@ -2,22 +2,22 @@
 
 names = ["Sara", "Noura", "Lama", "Reem", "Amal", "Lama"]
 
-# ===== Each student adds her function BELOW this line =====
-# Written by: Noura (task 5)
+# =====  Each student adds her function BELOW this line  =====
+# Written by:Noura (task 5)
 def to_upper(names):
     result = []
     for name in names:
         result.append(name.upper())
     return result
-# Written by: Munirah (task 1)
+# Written by:Munirah (task 1)
 def count_names(names):
     return len(names)
 
-# Written by: Neam (task 8)
+# Written by:Neeam (task 8)
 def sort_names(names):
     return sorted(names)
 
-# Written by: Joud (task 3)
+# Written by:Joud (task 3)
 def remove_duplicates(names):
     result = []
     for name in names:
@@ -25,7 +25,7 @@ def remove_duplicates(names):
             result.append(name)
     return result
 
-# ===== Each student adds her function ABOVE this line =====
+# =====  Each student adds her function ABOVE this line  =====
 
 def main():
     print("Welcome to the Class List Manager!")
